@@ -1,5 +1,8 @@
 # UGV Humwatan Edition (urdgvu)
 
+**API:** [urdu-bible-api-humwatan.vercel.app](https://urdu-bible-api-humwatan.vercel.app)  
+**Developer docs:** [urdu-bible-api-humwatan.vercel.app/docs](https://urdu-bible-api-humwatan.vercel.app/docs)  
+**API repo:** [github.com/sgeorge83/urdu-bible-api-humwatan](https://github.com/sgeorge83/urdu-bible-api-humwatan)  
 **Website:** [ugvhumwatan.org](https://ugvhumwatan.org/en/)  
 **Raw base URL:** `https://raw.githubusercontent.com/sgeorge83/urdu-bible-data2/main`
 
